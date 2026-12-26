@@ -23,8 +23,6 @@
             sonReceteNo++;
             return new Recete(sonReceteNo, hasta, doktor);
         }
-
-        // sira: 0'dan başlar
         public Recete ReceteGetir(int sira)
         {
             if (sira < 0 || sira >= receteSayisi)
@@ -33,8 +31,6 @@
             }
             return receteler[sira];
         }
-
-        // Başarılıysa "" döndürür, değilse hata mesajı
         public string ReceteKaydet(Recete recete)
         {
             if (recete.IlacSayisi == 0)
@@ -49,8 +45,6 @@
             receteSayisi++;
             return "";
         }
-
-        // KESİN ENGELLER: varsa ilaç eklenemez
         public string EngelKontrol(Recete recete, Ilac ilac, double doz)
         {
             if (recete.DoluMu)
@@ -75,13 +69,10 @@
             }
             return "";
         }
-
-        // UYARILAR: doktor onaylarsa yine de eklenebilir
         public string UyariKontrol(Recete recete, Ilac ilac)
         {
             return recete.EtkilesimKontrolEt(ilac) + kararDestek.LabIlacKontrol(recete.Hasta, ilac);
         }
-        // Veritabanından gelen reçeteyi kontrolsüz ekler
         public void ReceteYukle(Recete recete)
         {
             if (receteSayisi < receteler.Length)

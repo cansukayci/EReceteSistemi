@@ -22,7 +22,6 @@
         {
             return tc.Length == 11 && SadeceRakamMi(tc) && tc[0] != '0';
         }
-        // Geçersizse -1 döndürür
         public static int TamSayiCevir(string metin)
         {
             metin = metin.Trim();
@@ -37,7 +36,6 @@
             }
             return sonuc;
         }
-        // 5.2 veya 5,2 kabul edilir. Geçersizse -1 döndürür
         public static double OndalikCevir(string metin)
         {
             metin = metin.Trim();

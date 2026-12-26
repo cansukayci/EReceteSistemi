@@ -41,8 +41,6 @@
             this.hasta = hasta;
             this.doktor = doktor;
         }
-
-        // sira: 0'dan başlar
         public Ilac IlacGetir(int sira)
         {
             if (sira < 0 || sira >= ilacSayisi)
@@ -72,8 +70,6 @@
             }
             return false;
         }
-
-        // Yeni ilacın reçetedeki diğer ilaçlarla etkileşimlerini döndürür
         public string EtkilesimKontrolEt(Ilac yeniIlac)
         {
             string uyarilar = "";

@@ -67,8 +67,6 @@
             this.kritikAlt = kritikAlt;
             this.kritikUst = kritikUst;
         }
-
-        // METHOD OVERLOADING: notsuz ve notlu sonuç girişi
         public void SonucGir(double deger)
         {
             sonuc = deger;
@@ -114,11 +112,7 @@
             if (sonuc > normalUst) return "Yüksek";
             return "Normal";
         }
-
-        // Her test kendi yorumunu yazmak ZORUNDA
         public abstract string KlinikYorum();
-
-        // Varsayılan: uyarı yok. İsteyen alt sınıf override eder.
         public virtual string IlacUyarisi(Ilac ilac)
         {
             return "";

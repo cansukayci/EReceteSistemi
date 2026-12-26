@@ -13,8 +13,6 @@ namespace EReceteSistemi
         {
             get { return testSayisi; }
         }
-
-        // sira: 0'dan başlar
         public LabTesti TestGetir(int sira)
         {
             if (sira < 0 || sira >= testSayisi)
@@ -23,8 +21,6 @@ namespace EReceteSistemi
             }
             return testler[sira];
         }
-
-        // tur: 1 = Kan Şekeri, 2 = Potasyum, 3 = Hemoglobin
         public LabTesti TestIste(Hasta hasta, int tur)
         {
             if (testSayisi >= testler.Length)
@@ -82,7 +78,6 @@ namespace EReceteSistemi
             }
             return false;
         }
-        // Veritabanından gelen testi kendi numarasıyla ekler
         public LabTesti TestYukle(int testNo, Hasta hasta, int tur)
         {
             if (testSayisi >= testler.Length)

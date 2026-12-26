@@ -23,9 +23,6 @@
             this.btnLab = new System.Windows.Forms.Button();
             this.btnKararDestek = new System.Windows.Forms.Button();
             this.SuspendLayout();
-            // 
-            // lblBaslik
-            // 
             this.lblBaslik.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold);
             this.lblBaslik.ForeColor = System.Drawing.Color.FromArgb(25, 60, 110);
             this.lblBaslik.Location = new System.Drawing.Point(20, 20);
@@ -33,9 +30,6 @@
             this.lblBaslik.Size = new System.Drawing.Size(480, 80);
             this.lblBaslik.Text = "E-Reçete, Tahlil ve Klinik Karar Destek Sistemi";
             this.lblBaslik.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // btnHasta
-            // 
             this.btnHasta.BackColor = System.Drawing.Color.SteelBlue;
             this.btnHasta.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnHasta.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
@@ -46,9 +40,6 @@
             this.btnHasta.Text = "Hasta / Doktor İşlemleri";
             this.btnHasta.UseVisualStyleBackColor = false;
             this.btnHasta.Click += new System.EventHandler(this.btnHasta_Click);
-            // 
-            // btnRecete
-            // 
             this.btnRecete.BackColor = System.Drawing.Color.SeaGreen;
             this.btnRecete.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnRecete.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
@@ -59,9 +50,6 @@
             this.btnRecete.Text = "Elektronik Reçete";
             this.btnRecete.UseVisualStyleBackColor = false;
             this.btnRecete.Click += new System.EventHandler(this.btnRecete_Click);
-            // 
-            // btnLab
-            // 
             this.btnLab.BackColor = System.Drawing.Color.DarkOrange;
             this.btnLab.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnLab.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
@@ -72,9 +60,6 @@
             this.btnLab.Text = "Laboratuvar";
             this.btnLab.UseVisualStyleBackColor = false;
             this.btnLab.Click += new System.EventHandler(this.btnLab_Click);
-            // 
-            // btnKararDestek
-            // 
             this.btnKararDestek.BackColor = System.Drawing.Color.Firebrick;
             this.btnKararDestek.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKararDestek.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
@@ -85,9 +70,6 @@
             this.btnKararDestek.Text = "Klinik Karar Destek";
             this.btnKararDestek.UseVisualStyleBackColor = false;
             this.btnKararDestek.Click += new System.EventHandler(this.btnKararDestek_Click);
-            // 
-            // AnaForm
-            // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.WhiteSmoke;

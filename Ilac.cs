@@ -64,8 +64,6 @@
                 etkilesimSayisi++;
             }
         }
-
-        // Etkileşim varsa açıklamasını, yoksa "" döndürür
         public string EtkilesimBul(Ilac diger)
         {
             for (int i = 0; i < etkilesimSayisi; i++)

@@ -2,15 +2,7 @@
 {
     partial class LabForm
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
-
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -21,11 +13,6 @@
         }
 
         #region Windows Form Designer generated code
-
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             grpIstem = new GroupBox();
@@ -57,9 +44,6 @@
             grpSonuc.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dgvTestler).BeginInit();
             SuspendLayout();
-            // 
-            // grpIstem
-            // 
             grpIstem.Controls.Add(btnTestIste);
             grpIstem.Controls.Add(cmbTestTuru);
             grpIstem.Controls.Add(label2);
@@ -71,9 +55,6 @@
             grpIstem.TabIndex = 0;
             grpIstem.TabStop = false;
             grpIstem.Text = "Test İstemi";
-            // 
-            // btnTestIste
-            // 
             btnTestIste.BackColor = Color.DarkOrange;
             btnTestIste.ForeColor = Color.White;
             btnTestIste.Location = new Point(95, 110);
@@ -83,9 +64,6 @@
             btnTestIste.Text = "Test İste";
             btnTestIste.UseVisualStyleBackColor = false;
             btnTestIste.Click += btnTestIste_Click;
-            // 
-            // cmbTestTuru
-            // 
             cmbTestTuru.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbTestTuru.FormattingEnabled = true;
             cmbTestTuru.Items.AddRange(new object[] { "Açlık Kan Şekeri", "Potasyum", "Hemoglobin" });
@@ -93,36 +71,24 @@
             cmbTestTuru.Name = "cmbTestTuru";
             cmbTestTuru.Size = new Size(190, 28);
             cmbTestTuru.TabIndex = 3;
-            // 
-            // label2
-            // 
             label2.AutoSize = true;
             label2.Location = new Point(15, 72);
             label2.Name = "label2";
             label2.Size = new Size(71, 20);
             label2.TabIndex = 2;
             label2.Text = "Test Türü:";
-            // 
-            // cmbHasta
-            // 
             cmbHasta.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbHasta.FormattingEnabled = true;
             cmbHasta.Location = new Point(95, 32);
             cmbHasta.Name = "cmbHasta";
             cmbHasta.Size = new Size(190, 28);
             cmbHasta.TabIndex = 1;
-            // 
-            // label1
-            // 
             label1.AutoSize = true;
             label1.Location = new Point(15, 35);
             label1.Name = "label1";
             label1.Size = new Size(50, 20);
             label1.TabIndex = 0;
             label1.Text = "Hasta:";
-            // 
-            // grpSonuc
-            // 
             grpSonuc.Controls.Add(btnSonucKaydet);
             grpSonuc.Controls.Add(txtNot);
             grpSonuc.Controls.Add(label5);
@@ -135,9 +101,6 @@
             grpSonuc.TabIndex = 1;
             grpSonuc.TabStop = false;
             grpSonuc.Text = "Sonuç Girişi";
-            // 
-            // btnSonucKaydet
-            // 
             btnSonucKaydet.BackColor = Color.SteelBlue;
             btnSonucKaydet.ForeColor = Color.White;
             btnSonucKaydet.Location = new Point(95, 160);
@@ -147,50 +110,32 @@
             btnSonucKaydet.Text = "Sonucu Kaydet";
             btnSonucKaydet.UseVisualStyleBackColor = false;
             btnSonucKaydet.Click += btnSonucKaydet_Click;
-            // 
-            // txtNot
-            // 
             txtNot.Location = new Point(95, 119);
             txtNot.Name = "txtNot";
             txtNot.Size = new Size(190, 27);
             txtNot.TabIndex = 4;
-            // 
-            // label5
-            // 
             label5.AutoSize = true;
             label5.Location = new Point(15, 122);
             label5.Name = "label5";
             label5.Size = new Size(37, 20);
             label5.TabIndex = 3;
             label5.Text = "Not:";
-            // 
-            // txtSonuc
-            // 
             txtSonuc.Location = new Point(95, 82);
             txtSonuc.Name = "txtSonuc";
             txtSonuc.Size = new Size(190, 27);
             txtSonuc.TabIndex = 2;
-            // 
-            // label4
-            // 
             label4.AutoSize = true;
             label4.Location = new Point(15, 85);
             label4.Name = "label4";
             label4.Size = new Size(52, 20);
             label4.TabIndex = 1;
             label4.Text = "Sonuç:";
-            // 
-            // lblSeciliTest
-            // 
             lblSeciliTest.ForeColor = Color.DimGray;
             lblSeciliTest.Location = new Point(15, 28);
             lblSeciliTest.Name = "lblSeciliTest";
             lblSeciliTest.Size = new Size(270, 42);
             lblSeciliTest.TabIndex = 0;
             lblSeciliTest.Text = "Sağdaki tablodan bir test seçin.";
-            // 
-            // btnTumTestler
-            // 
             btnTumTestler.BackColor = Color.SeaGreen;
             btnTumTestler.ForeColor = Color.White;
             btnTumTestler.Location = new Point(12, 420);
@@ -200,9 +145,6 @@
             btnTumTestler.Text = "Tüm Testler";
             btnTumTestler.UseVisualStyleBackColor = false;
             btnTumTestler.Click += btnTumTestler_Click;
-            // 
-            // btnKritikler
-            // 
             btnKritikler.BackColor = Color.Firebrick;
             btnKritikler.ForeColor = Color.White;
             btnKritikler.Location = new Point(167, 420);
@@ -212,18 +154,12 @@
             btnKritikler.Text = "Sadece Kritikler";
             btnKritikler.UseVisualStyleBackColor = false;
             btnKritikler.Click += btnKritikler_Click;
-            // 
-            // label6
-            // 
             label6.AutoSize = true;
             label6.Location = new Point(12, 470);
             label6.Name = "label6";
             label6.Size = new Size(212, 20);
             label6.TabIndex = 4;
             label6.Text = "Kırmızı: Kritik, Sarı: Normal dışı";
-            // 
-            // dgvTestler
-            // 
             dgvTestler.AllowUserToAddRows = false;
             dgvTestler.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvTestler.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
@@ -238,58 +174,34 @@
             dgvTestler.Size = new Size(605, 535);
             dgvTestler.TabIndex = 5;
             dgvTestler.SelectionChanged += dgvTestler_SelectionChanged;
-            // 
-            // Column1
-            // 
             Column1.HeaderText = "No";
             Column1.MinimumWidth = 6;
             Column1.Name = "Column1";
             Column1.ReadOnly = true;
-            // 
-            // Column2
-            // 
             Column2.HeaderText = "Hasta";
             Column2.MinimumWidth = 6;
             Column2.Name = "Column2";
             Column2.ReadOnly = true;
-            // 
-            // Column3
-            // 
             Column3.HeaderText = "Test";
             Column3.MinimumWidth = 6;
             Column3.Name = "Column3";
             Column3.ReadOnly = true;
-            // 
-            // Column4
-            // 
             Column4.HeaderText = "Sonuç";
             Column4.MinimumWidth = 6;
             Column4.Name = "Column4";
             Column4.ReadOnly = true;
-            // 
-            // Column5
-            // 
             Column5.HeaderText = "Birim";
             Column5.MinimumWidth = 6;
             Column5.Name = "Column5";
             Column5.ReadOnly = true;
-            // 
-            // Column6
-            // 
             Column6.HeaderText = "Normal Aralık";
             Column6.MinimumWidth = 6;
             Column6.Name = "Column6";
             Column6.ReadOnly = true;
-            // 
-            // Column7
-            // 
             Column7.HeaderText = "Durum";
             Column7.MinimumWidth = 6;
             Column7.Name = "Column7";
             Column7.ReadOnly = true;
-            // 
-            // btnTestSil
-            // 
             btnTestSil.BackColor = Color.Gray;
             btnTestSil.ForeColor = Color.White;
             btnTestSil.Location = new Point(12, 515);
@@ -299,9 +211,6 @@
             btnTestSil.Text = "Seçili Testi Sil";
             btnTestSil.UseVisualStyleBackColor = false;
             btnTestSil.Click += btnTestSil_Click;
-            // 
-            // LabForm
-            // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(952, 553);

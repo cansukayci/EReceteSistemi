@@ -8,8 +8,6 @@
         {
             this.labYonetimi = labYonetimi;
         }
-
-        // Hastanın lab sonuçlarına göre bu ilaç için uyarı üretir
         public string LabIlacKontrol(Hasta hasta, Ilac ilac)
         {
             string uyarilar = "";

@@ -12,7 +12,6 @@
 
         public IlacDeposu()
         {
-            // ad, etken madde, maks doz, potasyum, kan şekeri, kanama
             Ilac varfarin = new Ilac("Varfarin 5mg", "varfarin", 10, false, false, true);
             Ilac aspirin = new Ilac("Aspirin 100mg", "asetilsalisilik asit", 3000, false, false, true);
             Ilac ibuprofen = new Ilac("Ibuprofen 400mg", "ibuprofen", 2400, false, false, true);
@@ -55,15 +54,11 @@
                 ilacSayisi++;
             }
         }
-
-        // Etkileşimi iki ilaca da ekler
         private void EtkilesimTanimla(Ilac a, Ilac b, string aciklama)
         {
             a.EtkilesimEkle(b.EtkenMadde, aciklama);
             b.EtkilesimEkle(a.EtkenMadde, aciklama);
         }
-
-        // sira: 1'den başlar
         public Ilac IlacGetir(int sira)
         {
             if (sira < 1 || sira > ilacSayisi)

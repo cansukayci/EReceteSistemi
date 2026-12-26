@@ -5,11 +5,8 @@ namespace EReceteSistemi
 {
     class Veritabani
     {
-        // SUNUCU_ADI yerine SSMS'teki sunucu adını yazın
         private static string baglantiCumlesi =
             "Server=.\\SQLEXPRESS;Database=EReceteDB;Trusted_Connection=True;TrustServerCertificate=True;";
-
-        // ================= PROGRAM AÇILIRKEN YÜKLEME =================
 
         public static string VerileriYukle(HastaYonetimi hy, LabYonetimi lab, ReceteYonetimi ry, IlacDeposu depo)
         {
@@ -117,8 +114,6 @@ namespace EReceteSistemi
             okuyucu.Close();
         }
 
-        // ================= KAYIT / GÜNCELLEME / SİLME =================
-
         public static string HastaKaydet(Hasta h)
         {
             SqlCommand komut = new SqlCommand(
@@ -191,8 +186,6 @@ namespace EReceteSistemi
                 baglanti.Close();
             }
         }
-
-        // Tek bir INSERT / UPDATE / DELETE komutunu çalıştırır
         private static string KomutCalistir(SqlCommand komut)
         {
             SqlConnection baglanti = new SqlConnection(baglantiCumlesi);

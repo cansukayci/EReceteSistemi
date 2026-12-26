@@ -14,7 +14,6 @@
         {
             get { return doktorSayisi; }
         }
-        // Başarılıysa "" döndürür, değilse hata mesajı
         public string HastaEkle(Hasta hasta)
         {
             if (hastaSayisi >= hastalar.Length)
@@ -78,7 +77,6 @@
             }
             return null;
         }
-        // 1) TC ile arama
         public Hasta HastaAra(string tcNo)
         {
             for (int i = 0; i < hastaSayisi; i++)
@@ -90,7 +88,6 @@
             }
             return null;
         }
-        // 2) Ad ve soyad ile arama
         public Hasta HastaAra(string ad, string soyad)
         {
             for (int i = 0; i < hastaSayisi; i++)
